@@ -147,7 +147,7 @@ let
     python = {
       symbol = "";
       style = "bg:green";
-      format = "[[ $symbol( $version)(\(#$virtualenv\)) ](fg:crust bg:green)]($style)";
+      format = "([[ \(#$virtualenv\) ](fg:crust bg:green)]($style))";
     };
 
     docker_context = {
@@ -363,7 +363,7 @@ let
     java    = { format = "via [$symbol($version )]($style)"; };
     kotlin  = { format = "via [$symbol($version )]($style)"; };
     haskell = { format = "via [$symbol($version )]($style)"; };
-    python  = { format = "via [$symbol($version )(\\($virtualenv\\) )]($style)"; };
+    python  = { format = "(via [\\($virtualenv\\) ]($style))"; };
 
     conda = {
       format = "[$symbol$environment ]($style)";
