@@ -70,6 +70,7 @@ in
     [
       # Cross-platform CLI tools
       bat
+      fzf
       wget
       git
       fastfetch

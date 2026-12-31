@@ -1,6 +1,8 @@
 { pkgs, ... }:
 
 {
+  imports = [ ./herdr-app.nix ];
+
   # herdr reads ~/.config/herdr/config.toml on Linux and macOS. Only the file is
   # linked - herdr keeps session.json, sockets and logs in the same directory.
   #

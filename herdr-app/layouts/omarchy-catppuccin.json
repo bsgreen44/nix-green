@@ -1,0 +1,225 @@
+{
+  "id": "root",
+  "type": "row",
+  "titlebar": "none",
+  "traffic_lights": [
+    12,
+    16
+  ],
+  "background": "canvas",
+  "terminal_padding": [
+    10,
+    8
+  ],
+  "children": [
+    {
+      "id": "sidebar",
+      "type": "column",
+      "size": {
+        "px": 250
+      },
+      "min": 44,
+      "max": 480,
+      "background": "canvas",
+      "resizable": false,
+      "children": [
+        {
+          "id": "brand",
+          "type": "block",
+          "size": {
+            "px": 42
+          },
+          "window_drag": true,
+          "content": {
+            "mod": "workspace-chrome-square"
+          },
+          "border": {
+            "width": 0,
+            "color": "border"
+          }
+        },
+        {
+          "id": "sidebar-lists",
+          "type": "column",
+          "children": [
+            {
+              "id": "spaces",
+              "type": "block",
+              "size": {
+                "weight": 1
+              },
+              "min": 90,
+              "content": {
+                "mod": "spaces-square"
+              },
+              "border": {
+                "width": 0,
+                "color": "border"
+              }
+            },
+            {
+              "id": "agents",
+              "type": "block",
+              "size": {
+                "weight": 1
+              },
+              "min": 90,
+              "content": {
+                "mod": "agents-square"
+              },
+              "border": {
+                "width": 0,
+                "color": "border"
+              }
+            }
+          ],
+          "gap": 7
+        },
+        {
+          "id": "sidebar-footer",
+          "type": "block",
+          "size": {
+            "px": 28
+          },
+          "content": {
+            "mod": "workspace-chrome-square",
+            "props": {
+              "footer": true
+            }
+          },
+          "border": {
+            "width": 0,
+            "color": "border"
+          }
+        }
+      ],
+      "gap": 7
+    },
+    {
+      "id": "work",
+      "type": "column",
+      "resizable": false,
+      "children": [
+        {
+          "id": "tabs",
+          "type": "block",
+          "size": {
+            "px": 42
+          },
+          "window_drag": true,
+          "content": {
+            "mod": "tabs-files"
+          },
+          "border": {
+            "width": 0,
+            "color": "border"
+          }
+        },
+        {
+          "id": "work-body",
+          "type": "row",
+          "padding": 0,
+          "gap": 7,
+          "children": [
+            {
+              "id": "main",
+              "type": "block",
+              "content": {
+                "tab": "active",
+                "pane": {
+                  "gap": 7,
+                  "radius": 0,
+                  "background": "#1e1e2eeb",
+                  "lone": true,
+                  "border": {
+                    "width": 0,
+                    "color": "border"
+                  },
+                  "focus": {
+                    "width": 0,
+                    "color": "accent"
+                  },
+                  "header": {
+                    "content": {
+                      "mod": "pane-square"
+                    },
+                    "height": 42,
+                    "position": "top",
+                    "reveal": "always"
+                  }
+                }
+              }
+            },
+            {
+              "id": "panel",
+              "type": "column",
+              "hidden": true,
+              "size": {
+                "px": 420
+              },
+              "min": 280,
+              "max": 900,
+              "children": [
+                {
+                  "id": "panel-body",
+                  "type": "column",
+                  "gap": 7,
+                  "children": [
+                    {
+                      "id": "files",
+                      "type": "block",
+                      "size": { "weight": 1 },
+                      "min": 100,
+                      "background": "chrome",
+                      "content": {
+                        "mod": "files-square",
+                        "props": { "fileViewer": "nvim" }
+                      }
+                    },
+                    {
+                      "id": "git",
+                      "type": "block",
+                      "size": { "weight": 1 },
+                      "min": 100,
+                      "background": "chrome",
+                      "content": {
+                        "mod": "git-graph"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "background": "canvas",
+              "border": {
+                "width": 0,
+                "color": "border"
+              }
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "type": "block",
+          "size": {
+            "px": 28
+          },
+          "content": {
+            "mod": "workspace-status-square",
+            "props": { "usageProviders": [] }
+          },
+          "border": {
+            "width": 0,
+            "color": "border"
+          }
+        }
+      ],
+      "gap": 7
+    }
+  ],
+  "theme": "catppuccin-mocha",
+  "padding": 1,
+  "gap": 7,
+  "window_blur": true,
+  "terminal_opacity": 0,
+  "terminal_menu": "menu-square"
+}
