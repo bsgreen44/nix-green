@@ -94,6 +94,7 @@ in
       vlc
       proton-vpn
       herdr-desktop
+      herdr-core
 
       # Linux-only TUIs (skipped on macOS)
       yazi # TUI file manager
