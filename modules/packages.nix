@@ -93,6 +93,7 @@ in
       localsend
       vlc
       proton-vpn
+      herdr-desktop
 
       # Linux-only TUIs (skipped on macOS)
       yazi # TUI file manager
