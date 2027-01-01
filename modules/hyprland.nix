@@ -383,6 +383,8 @@ in
       -- Application launchers
       hl.bind(mod .. " + Return",     hl.dsp.exec_cmd(terminal))
       hl.bind(mod .. " + SHIFT + B",  hl.dsp.exec_cmd(browser))
+      hl.bind(mod .. " + SHIFT + Z",  hl.dsp.exec_cmd("zen-beta"))
+      hl.bind(mod .. " + SHIFT + H",  hl.dsp.exec_cmd("herdr-app"))
       hl.bind(mod .. " + SHIFT + F",  hl.dsp.exec_cmd("${apps.fileManager.command}"))
       hl.bind(mod .. " + SHIFT + O",  hl.dsp.exec_cmd("obsidian"))
       hl.bind(mod .. " + SHIFT + V",  hl.dsp.exec_cmd("codium"))
@@ -402,8 +404,8 @@ in
       hl.bind(mod .. " + ALT + F",    hl.dsp.window.fullscreen({ mode = "maximized" }))
       -- routes through hypridle's guarded lock_cmd to avoid double hyprlock
       hl.bind(mod .. " + L",          hl.dsp.exec_cmd("loginctl lock-session"))
-      -- Z = "zzz", manual screensaver
-      hl.bind(mod .. " + SHIFT + Z",  hl.dsp.exec_cmd("screensaver"))
+      -- manual screensaver, next to SUPER + L (lock)
+      hl.bind(mod .. " + CTRL + L",   hl.dsp.exec_cmd("screensaver"))
       hl.bind(mod .. " + ESCAPE",     hl.dsp.exec_cmd(powermenu))
       hl.bind(mod .. " + CTRL + V",   hl.dsp.exec_cmd([[cliphist list | rofi -dmenu | cliphist decode | wl-copy]]))
       -- Universal clipboard: the Insert-key forms work in terminals and GUI apps alike
@@ -413,8 +415,7 @@ in
       hl.bind(mod .. " + SHIFT + S",  hl.dsp.exec_cmd([[grim -g "$(slurp)" -t png | wl-copy]]))
       -- Local Whisper dictation: press to record, press again to type the transcript
       hl.bind(mod .. " + D",          hl.dsp.exec_cmd("dictation"))
-      hl.bind(mod .. " + K",          hl.dsp.exec_cmd([[rofi -modi "keybinds:hypr-keybinds" -show keybinds -p " Keybinds"]]))
-      hl.bind(mod .. " + SHIFT + H",  hl.dsp.exec_cmd([[rofi -modi "keybinds:hypr-keybinds" -show keybinds -p " Keybinds"]]))
+      hl.bind(mod .. " + H",          hl.dsp.exec_cmd([[rofi -modi "keybinds:hypr-keybinds" -show keybinds -p " Keybinds"]]))
       -- Through systemd so a bar toggled back on is still supervised by the unit.
       hl.bind(mod .. " + SHIFT + SPACE", hl.dsp.exec_cmd([[systemctl --user is-active --quiet waybar && systemctl --user stop waybar || systemctl --user start waybar]]))
       -- Notifications: N dismisses the top one, CTRL+N clears the whole stack.

@@ -47,7 +47,7 @@ in
     description = ''
       Run the screensaver when the session goes idle. When false, hypridle's
       3-minute listener locks the session directly instead. Either way the
-      `screensaver` command and its SUPER + SHIFT + Z bind stay available for
+      `screensaver` command and its SUPER + CTRL + L bind stay available for
       manual use.
     '';
   };

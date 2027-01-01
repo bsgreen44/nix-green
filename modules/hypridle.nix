@@ -3,7 +3,7 @@
 let
   # 3 minutes: either the screensaver (which arms its own 120s lock timer, so the
   # session locks at ~5 minutes - see modules/screensaver.nix) or a straight lock.
-  # Flip `green.screensaver.enable` to choose; the manual SUPER + SHIFT + Z
+  # Flip `green.screensaver.enable` to choose; the manual SUPER + CTRL + L
   # screensaver bind works either way.
   idleAction =
     if config.green.screensaver.enable

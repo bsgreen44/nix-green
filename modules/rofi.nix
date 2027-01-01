@@ -10,6 +10,8 @@ let
 Super + Return                 →  Terminal (${terminal.command})
 Super + Space                  →  App launcher (rofi)
 Super + Shift + B              →  Browser (brave)
+Super + Shift + Z              →  Zen Browser
+Super + Shift + H              →  Herdr
 Super + Shift + F              →  File manager (${fileManager.command})
 Super + Shift + O              →  Obsidian
 Super + Shift + V              →  VSCodium
@@ -64,12 +66,11 @@ Super + Scroll                 →  Cycle workspaces
 Super + S                      →  Toggle scratchpad
 Super + Alt + S                →  Move window to scratchpad
 Super + L                      →  Lock screen
-Super + Shift + Z              →  Screensaver
+Super + Ctrl + L               →  Screensaver
 Super + Esc                    →  Power menu
 Super + Shift + Esc            →  Exit Hyprland
 Super + Shift + Space          →  Toggle Waybar
-Super + K                      →  Show this keybind list
-Super + Shift + H              →  Show this keybind list
+Super + H                      →  Show this keybind list
 Super + C                      →  Copy (any app)
 Super + V                      →  Paste (any app)
 Super + X                      →  Cut (any app)

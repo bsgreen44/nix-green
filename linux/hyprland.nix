@@ -27,7 +27,7 @@
   };
 
   # Idle screensaver. false makes hypridle's 3-minute timeout lock the session
-  # directly; SUPER + SHIFT + Z still launches the screensaver by hand.
+  # directly; SUPER + CTRL + L still launches the screensaver by hand.
   green.screensaver.enable = false;
 
   # Overrides the `cli` default from ./home.nix.

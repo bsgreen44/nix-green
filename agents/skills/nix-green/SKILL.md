@@ -57,7 +57,7 @@ All under `modules/` unless a path says otherwise.
 | Hyprland keybinds, window rules, gaps, animations, autostart | `hyprland.nix` (inline Lua) |
 | Per-workspace layout toggle | `hypr-workspace-layout.nix` |
 | Voice dictation | `dictation.nix` |
-| Launcher, keybind cheat sheet (SUPER+K) | `rofi.nix` - keep the cheat sheet in sync with binds |
+| Launcher, keybind cheat sheet (SUPER+H) | `rofi.nix` - keep the cheat sheet in sync with binds |
 | Status bar | `waybar.nix`; macOS `sketchybar.nix` |
 | Notifications, OSD, lock, idle, screensaver | `mako.nix`, `swayosd.nix`, `hyprlock.nix`, `hypridle.nix`, `screensaver.nix` |
 | Colors | `palette.nix`, used by each program's module; `themes.nix`, `kdethemes.nix` for the rest |

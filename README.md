@@ -289,7 +289,7 @@ Only the config file is linked, not the directory, because herdr keeps `session.
 ## Hyprland
 
 ### Is there a keybind list?
-`SUPER + SHIFT + H` opens a searchable keybind list. Edit the keybinds in `hyprland.nix`, and the descriptions in `rofi.nix`. App names that come from the role registry (terminal, file manager) are interpolated into both, so those stay in sync on their own. See [hyprland wiki](https://wiki.hypr.land/Configuring/Binds/) on how to set binds.
+`SUPER + H` opens a searchable keybind list. Edit the keybinds in `hyprland.nix`, and the descriptions in `rofi.nix`. App names that come from the role registry (terminal, file manager) are interpolated into both, so those stay in sync on their own. See [hyprland wiki](https://wiki.hypr.land/Configuring/Binds/) on how to set binds.
 
 ### How do I copy and paste the same way in every app?
 Use `SUPER + C` to copy, `SUPER + V` to paste and `SUPER + X` to cut. They send `Ctrl + Insert`, `Shift + Insert` and `Ctrl + X` to the focused window, which terminals and GUI apps both understand, so one set of keys works everywhere. Ghostty and kitty normally paste the primary selection on `Shift + Insert`, so both are set to paste the clipboard instead. `SUPER + CTRL + V` opens the clipboard history.
@@ -341,7 +341,7 @@ To turn the screensaver off, flip the `green.screensaver.enable` option - `~/nix
 ```
 green.screensaver.enable = false;
 ```
-When `true`, hypridle's 3-minute idle timeout runs `screensaver --lock`, and the screensaver locks the session itself after a further 2 minutes. When `false`, that timeout runs `loginctl lock-session` directly. The 2.5-minute dim, 5.5-minute display-off and 20-minute suspend listeners are the same either way, and `SUPER + SHIFT + Z` still launches the screensaver by hand in both cases.
+When `true`, hypridle's 3-minute idle timeout runs `screensaver --lock`, and the screensaver locks the session itself after a further 2 minutes. When `false`, that timeout runs `loginctl lock-session` directly. The 2.5-minute dim, 5.5-minute display-off and 20-minute suspend listeners are the same either way, and `SUPER + CTRL + L` still launches the screensaver by hand in both cases.
 
 Flip the flag and run `rebuild` (or `sudo nixos-rebuild switch --flake .#hyprland --impure`, or `home-manager switch --flake .#username-hyprland` on other distros).
 
